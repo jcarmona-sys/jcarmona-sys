@@ -34,12 +34,12 @@ Desarrollador de software orientado a aplicaciones web y de escritorio, arquitec
 
 | Proyecto | Alcance |
 |---|---|
-| [WOM](https://github.com/jcarmona-sys/proyectos-showcase/blob/main/projects/itc-wom.md) | Órdenes de trabajo, documentos y permisos. |
-| [TCM](https://github.com/jcarmona-sys/proyectos-showcase/blob/main/projects/tcm.md) | Inventario, resguardos y trazabilidad de herramientas. |
-| [PCM](https://github.com/jcarmona-sys/proyectos-showcase/blob/main/projects/pcm.md) | Control de obra y evolución de aplicaciones de proyecto. |
-| [NOM-035](https://github.com/jcarmona-sys/proyectos-showcase/blob/main/projects/nom035.md) | Cuestionarios, flujos y conservación de respuestas. |
-| [JZ-inv](https://github.com/jcarmona-sys/proyectos-showcase/blob/main/projects/invitacion-digital.md) | Invitación interactiva, RSVP y administración con datos protegidos. |
-| [Nexo](https://github.com/jcarmona-sys/proyectos-showcase/blob/main/projects/nexo.md) | Asistencia remota con agentes, API y visor. |
+| [WOM](https://github.com/jcarmona-sys/proyectos-showcase/blob/cb6d25ab1e183f78e55e16a003ff7a2f95f8a8ed/projects/itc-wom.md) | Órdenes de trabajo, documentos y permisos. |
+| [TCM](https://github.com/jcarmona-sys/proyectos-showcase/blob/cb6d25ab1e183f78e55e16a003ff7a2f95f8a8ed/projects/tcm.md) | Inventario, resguardos y trazabilidad de herramientas. |
+| [PCM](https://github.com/jcarmona-sys/proyectos-showcase/blob/cb6d25ab1e183f78e55e16a003ff7a2f95f8a8ed/projects/pcm.md) | Control de obra y evolución de aplicaciones de proyecto. |
+| [NOM-035](https://github.com/jcarmona-sys/proyectos-showcase/blob/cb6d25ab1e183f78e55e16a003ff7a2f95f8a8ed/projects/nom035.md) | Cuestionarios, flujos y conservación de respuestas. |
+| [JZ-inv](https://github.com/jcarmona-sys/proyectos-showcase/blob/cb6d25ab1e183f78e55e16a003ff7a2f95f8a8ed/projects/invitacion-digital.md) | Invitación interactiva, RSVP y administración con datos protegidos. |
+| [Nexo](https://github.com/jcarmona-sys/proyectos-showcase/blob/cb6d25ab1e183f78e55e16a003ff7a2f95f8a8ed/projects/nexo.md) | Asistencia remota con agentes, API y visor. |
 
 ## Repositorios públicos
 
